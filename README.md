@@ -93,7 +93,7 @@ A returned RV is locked, and it isn't yours anymore. Slim jim the door or smash 
 
 1. Download `Private-Domicile-0.1.zip` from Releases.
 2. Close the game.
-3. Unzip it into your `vodka-win64` folder, so that `scripts` and `plugins` merge with yours.
+3. Unzip it into your game folder, so that `scripts` and `plugins` merge with yours.
 4. Start the game, load your save and open Paradise RVs on the phone.
 
 | File | Description |
@@ -106,7 +106,6 @@ A returned RV is locked, and it isn't yours anymore. Slim jim the door or smash 
 
 ## Known limits
 
-- The plugin only works on game build 1.0.2.1 and does nothing on any other.
 - Texts are pop-ups only. They aren't kept in the Messages app.
 - The police always know your face and clothes as well as the RV.
 
